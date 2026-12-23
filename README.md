@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
 </p>
 
-# 🧠 IntelliDoc AI
+# 🧠 DocuMind-AI
 
 **The most modern AI-powered document intelligence platform.**
 
