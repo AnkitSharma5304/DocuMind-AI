@@ -953,5 +953,5 @@ npm test
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/nitingupta954">Nitin Gupta</a>
+  Built with ❤️ by <a href="https://github.com/AnkitSharma5304">Ankit Sharma</a>
 </p>
